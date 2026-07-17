@@ -1,0 +1,14 @@
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\bin\Debug\net8.0\Snake.exe
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\bin\Debug\net8.0\Snake.deps.json
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\bin\Debug\net8.0\Snake.runtimeconfig.json
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\bin\Debug\net8.0\Snake.dll
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\bin\Debug\net8.0\Snake.pdb
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\obj\Debug\net8.0\Snake.GeneratedMSBuildEditorConfig.editorconfig
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\obj\Debug\net8.0\Snake.AssemblyInfoInputs.cache
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\obj\Debug\net8.0\Snake.AssemblyInfo.cs
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\obj\Debug\net8.0\Snake.csproj.CoreCompileInputs.cache
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\obj\Debug\net8.0\Snake.dll
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\obj\Debug\net8.0\refint\Snake.dll
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\obj\Debug\net8.0\Snake.pdb
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\obj\Debug\net8.0\Snake.genruntimeconfig.cache
+D:\Skola\ING\1_rocnik\Pokrocile_Programovani\Snake-refactored\obj\Debug\net8.0\ref\Snake.dll
